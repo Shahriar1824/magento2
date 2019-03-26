@@ -3,7 +3,6 @@
 /.metadata
 /.project
 /.settings
-/.vscode
 atlassian*
 /nbproject
 /robots.txt
@@ -33,7 +32,6 @@ atlassian*
 /.php_cs
 /.php_cs.cache
 /grunt-config.json
-/dev/tools/grunt/configs/local-themes.js
 /pub/media/*.*
 !/pub/media/.htaccess
 /pub/media/attribute/*
@@ -67,3 +65,4 @@ atlassian*
 /generated/*
 !/generated/.htaccess
 .DS_Store
+config.bat
